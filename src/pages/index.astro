@@ -1,0 +1,85 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Minh Thắng | Portfolio">
+	<div class="pt-8 md:pt-16 pb-0 text-center overflow-hidden h-24 md:h-auto">
+		<h1 class="text-5xl sm:text-7xl md:text-9xl font-black text-cyan-400 tracking-tighter opacity-15 select-none leading-none uppercase">
+			Portfolio
+		</h1>
+	</div>
+
+	<main class="max-w-3xl mx-auto px-4 md:px-6 py-8 md:py-12 font-sans -mt-8 md:-mt-16 relative z-10">
+		<header class="mb-8 md:mb-12 border-b border-gray-100 pb-8 flex flex-col-reverse md:flex-row items-center md:justify-between gap-6 text-center md:text-left">
+			<div class="w-full">
+				<h1 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-2">Huỳnh Minh Thắng</h1>
+				<p class="text-cyan-600 font-semibold text-base md:text-lg">@minhthang.site</p>
+				<div class="mt-4 flex flex-wrap justify-center md:justify-start gap-2 md:gap-3">
+					<span class="bg-blue-50 text-blue-700 px-3 py-1 rounded-md text-[10px] md:text-xs font-bold border border-blue-100 uppercase tracking-wider">CachyOS 🚀</span>
+					<span class="bg-indigo-50 text-indigo-700 px-3 py-1 rounded-md text-[10px] md:text-xs font-bold border border-indigo-100 uppercase tracking-wider">React ⚛️</span>
+				</div>
+			</div>
+			
+			<div class="flex-shrink-0">
+				<img 
+					src="/avatar.jpg" 
+					alt="Minh Thắng" 
+					class="w-20 h-20 md:w-28 md:h-28 rounded-full object-cover border-4 border-white shadow-xl"
+					onerror="this.style.display='none'"
+				/>
+			</div>
+		</header>
+
+		<section class="mb-10 md:mb-12">
+			<h2 class="text-xl md:text-2xl font-bold text-gray-900 mb-4 uppercase tracking-tight">Sinh viên IT @ BDU</h2>
+			<p class="text-gray-600 leading-relaxed text-base md:text-lg mb-6">
+				Chào ông, tôi là <strong class="text-gray-900">Thắng</strong>. Hiện tôi đang tập trung hoàn thiện các dự án môn học và nghiên cứu sâu về Linux trên con CachyOS.
+			</p>
+			
+			<div class="bg-gray-50 border border-gray-100 rounded-2xl p-5 md:p-6 flex flex-col sm:flex-row gap-4 sm:gap-8 md:gap-10">
+				<div class="flex items-center gap-3 text-gray-700 overflow-hidden">
+					<span class="text-lg">📧</span>
+					<a href="https://mail.google.com/mail/?view=cm&fs=1&to=minhthang5956535@gmail.com" target="_blank" class="hover:text-cyan-600 transition font-medium text-sm md:text-base truncate">minhthang5956535@gmail.com</a>
+				</div>
+				<div class="flex items-center gap-3 text-gray-700">
+					<span class="text-lg">📞</span>
+					<a href="tel:+84326337421" class="hover:text-cyan-600 transition font-medium text-sm md:text-base">+84 326 337 421</a>
+				</div>
+			</div>
+		</section>
+
+		<section>
+			<h2 class="text-xl md:text-2xl font-bold text-gray-900 mb-6 flex items-center gap-2 uppercase tracking-tight">📂 Dự án cá nhân</h2>
+			<div class="grid gap-6 md:gap-8">
+				<div class="group block bg-white border border-gray-200 rounded-3xl overflow-hidden shadow-sm relative italic opacity-85">
+					<div class="absolute top-3 right-3 md:top-4 md:right-4 z-10">
+						<span class="bg-yellow-100 text-yellow-700 text-[10px] md:text-xs px-2 py-1 rounded-full font-bold border border-yellow-200">
+							🚧 ĐANG XÂY DỰNG
+						</span>
+					</div>
+
+					<div class="aspect-video w-full bg-gray-100 flex items-center justify-center">
+						<span class="text-gray-400 font-bold text-sm md:text-base">Coming Soon...</span>
+					</div>
+					
+					<div class="p-6 md:p-8 bg-gray-50/50">
+						<h3 class="text-xl md:text-2xl font-bold text-gray-400">🛒 Web Bán Linh Kiện PC</h3>
+						<p class="text-gray-500 mt-2 text-sm md:text-base">Dự án đang trong quá trình phát triển và hoàn thiện các tính năng.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<footer class="mt-16 md:mt-24 pt-8 border-t border-gray-100 text-center text-gray-400 text-xs md:text-sm italic">
+			<p>© 2026 Minh Thắng. Build with 💙 on CachyOS.</p>
+		</footer>
+	</main>
+</Layout>
+
+<style is:global>
+	body {
+		background-color: #fcfcfc;
+		scroll-behavior: smooth;
+		word-wrap: break-word; /* Chống tràn chữ trên điện thoại */
+	}
+</style>
